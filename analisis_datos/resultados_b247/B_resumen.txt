@@ -1,0 +1,70 @@
+cargas: 737 | programadas en <=490 min: 74.1 %
+fracción lista en ~8 h según el umbral (°C: %): {555: 100, 558: 100, 561: 100, 564: 100, 567: 100, 570: 100, 573: 100, 576: 100, 579: 99, 582: 99, 585: 97, 588: 93, 591: 89, 594: 85, 597: 81, 600: 76, 603: 72, 606: 67, 609: 62, 612: 54, 615: 47, 618: 36, 621: 27, 624: 21, 627: 16, 630: 12}
+
+=== según cómo se calibre el criterio (totales en horas de saturación para las cargas analizadas) ===
+calibracion             50 % listas en 8 h  calibrado a la base  90 % listas en 8 h  95 % listas en 8 h
+umbral                               614.0                602.0               590.0               587.0
+listas_8h_pct                         49.0                 73.1                90.2                94.4
+sin_dato                               0.0                  0.0                 0.0                 0.0
+req_mediana                            8.2                  7.0                 6.0                 5.7
+req_p5                                 5.3                  4.4                 3.5                 3.4
+req_p95                               11.3                  9.8                 8.5                 8.2
+piden_menos_8_pct                     44.6                 70.4                87.8                92.4
+piden_mas_8_pct                       55.4                 29.6                12.2                 7.6
+A_extension_actual_h                 661.7                230.6                42.7                21.2
+A_ahorro_orden_h                     185.6                104.9                29.9                15.9
+A_cargas_que_ganan_pct                26.7                 16.7                 6.4                 3.1
+B_ahorro_orden_h                     224.6                203.7               186.5               182.7
+B_ahorro_orden_medio_h                 0.3                  0.3                 0.3                 0.2
+B_cargas_que_ganan_pct                33.8                 32.4                31.2                30.9
+B_ajuste_recorta_h                   543.8              1,080.8             1,684.8             1,839.9
+B_ajuste_agrega_h                    582.5                195.9                33.7                16.4
+B_ajuste_neto_h                      -38.8                884.9             1,651.1             1,823.5
+B_total_neto_h                       185.8              1,088.6             1,837.6             2,006.2
+
+=== detalle con el umbral calibrado: 602 °C ===
+ganancia por reordenar (B): media 0.28 h | mediana 0.01 | p75 0.41 | p90 1.01 | máx 2.52
+el 20 % de cargas con más ganancia concentra 75 % del ahorro
+   req_actual  req_mejor     g    gA  ordenes_permitidos  cargas
+n                                                               
+4        6.60       6.41  0.19  0.06                7.81     551
+5        8.62       8.07  0.55  0.39               47.10     186
+cargas sin otro orden permitido: 2 %
+
+¿coincide con lo que programó Ternium?  spearman requerido-vs-programado = -0.018
+  de las extendidas por Ternium, el modelo pide >8 h en 26 % ; de las no extendidas, en 27 %
+
+=== por umbral ===
+ umbral  listas_8h_pct  B_orden_medio_h  A_orden_total_h  B_ajuste_neto_h  sin_dato
+    555         100.00             0.20         0.000000          3327.16         0
+    558         100.00             0.21         0.000000          3206.87         0
+    561         100.00             0.21         0.000000          3083.00         0
+    564         100.00             0.21         0.000000          2955.39         0
+    567         100.00             0.22         0.000000          2823.81         0
+    570         100.00             0.22         0.000000          2688.00         0
+    573         100.00             0.23         0.000000          2547.73         0
+    576         100.00             0.23         0.470000          2402.62         0
+    579          99.32             0.23         1.470000          2252.34         0
+    582          98.78             0.24         3.690000          2096.51         0
+    585          97.15             0.24         8.990000          1934.76         0
+    588          93.35             0.25        20.129999          1766.78         0
+    591          88.87             0.25        35.320000          1592.04         0
+    594          85.07             0.26        53.250000          1410.04         0
+    597          81.14             0.27        71.910004          1220.22         0
+    600          76.12             0.27        91.430000          1022.06         0
+    603          71.51             0.28       112.239998           814.67         0
+    606          66.62             0.29       133.500000           597.38         0
+    609          62.28             0.29       153.550003           369.12         0
+    612          53.60             0.30       173.110001           128.77         0
+    615          46.68             0.31       191.479996          -124.86         0
+    618          35.82             0.32       206.270004          -393.38         0
+    621          27.27             0.32       218.300003          -678.44         0
+    624          20.90             0.33       230.080002          -982.17         0
+    627          15.88             0.34       241.679993         -1307.21         0
+    630          12.35             0.35       254.089996         -1656.48         0
+orden elegido a 602 °C usado con 597 °C: pierde en promedio 0.00 h frente a re-optimizar
+orden elegido a 602 °C usado con 607 °C: pierde en promedio 0.00 h frente a re-optimizar
+
+=== contraste con ensayos (cargas: 497) | falta = requerido - programado
+  cedencia  : rho=-0.085 [95 %: -0.159, -0.012] (se esperaría positiva) | cuarto con más falta menos cuarto con menos: -0.62
+  elongación: rho=+0.062 [95 %: -0.012, +0.135] (se esperaría negativa) | cuarto con más falta menos cuarto con menos: +0.51

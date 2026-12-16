@@ -1,0 +1,11 @@
+optimo                       B  209.5 h | A  105.8 h | cargas que ganan >0.1: 308 | empeoran >0.1: 0 | >=1 h: 79
+un intercambio (el mejor)    B  185.7 h | A   93.7 h | cargas que ganan >0.1: 292 | empeoran >0.1: 0 | >=1 h: 65
+regla delgada a 2            B  114.9 h | A   51.4 h | cargas que ganan >0.1: 162 | empeoran >0.1: 20 | >=1 h: 52
+regla: aplicable 504 | ya cumplida 167 | no permitida 233 | cambia orden 337 | de ellas, un solo intercambio 321
+  entre las que cambia: media 0.341 mediana 0.064 | mejoran>0.1 162 | sin cambio 155 | empeoran>0.1 20 | peor caso -1.09 h
+  espesor 0.5 mm -> lambda_r a 500 C = 14.19 W/mK (axial 40.8)
+  espesor 0.77 mm -> lambda_r a 500 C = 18.20 W/mK (axial 40.8)
+  espesor 1.0 mm -> lambda_r a 500 C = 20.77 W/mK (axial 40.8)
+  espesor 1.52 mm -> lambda_r a 500 C = 24.87 W/mK (axial 40.8)
+  espesor 2.0 mm -> lambda_r a 500 C = 27.40 W/mK (axial 40.8)
+lamina mas delgada, % por posicion (245 cargas): {'actual': [28, 10, 28, 22, 11], 'optimo': [8, 64, 11, 9, 8], 'permitidos': [26, 25, 21, 19, 9]}

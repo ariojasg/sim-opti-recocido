@@ -1,0 +1,9 @@
+escenario,tipo,ganancia_media_h,empeoran_pct
+h -30 %,con regla,0.2897222222222222,1.6666666666666667
+h -30 %,libre,0.4721296296296297,1.6666666666666667
+h +30 %,con regla,0.30365740740740743,0.0
+h +30 %,libre,0.4672685185185185,0.0
+contacto de fuentes,con regla,0.46319444444444446,0.0
+contacto de fuentes,libre,0.7143981481481482,0.0
+rampa 2x lenta,con regla,0.26185185185185184,0.0
+rampa 2x lenta,libre,0.4037962962962963,0.0

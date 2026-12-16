@@ -1,0 +1,151 @@
+ganancia media 0.284 total 209.5 | >=0.25: 245 >=1: 79 | sin ganancia (<0.05): 395
+todas ordenes equivalentes al mejor: mediana 2.0 | % con uno solo 22 | permitidos media 17.7
+ganancia>=0.25 ordenes equivalentes al mejor: mediana 2.0 | % con uno solo 31 | permitidos media 29.2
+
+== 1. tiempo de una misma bobina según la posición (h respecto a su promedio) y % de bobinas para las que es la peor / mejor
+4 bobinas | dif media [-0.36, -0.58, 0.43, 0.51] | peor % [2.0, 0.0, 21.0, 76.0] | mejor % [27.0, 73.0, 0.0, 0.0]
+    rango medio entre mejor y peor posición (h): 1.2 | rango medio entre bobinas de una carga, en la misma posición (h): 2.19
+5 bobinas | dif media [-0.08, -1.16, -0.07, 1.1, 0.21] | peor % [0.0, 0.0, 0.0, 98.0, 2.0] | mejor % [2.0, 98.0, 0.0, 0.0, 0.0]
+    rango medio entre mejor y peor posición (h): 2.27 | rango medio entre bobinas de una carga, en la misma posición (h): 2.74
+
+== 2. la bobina intrínsecamente más lenta de cada carga (promedio sobre posiciones) coincide con la de...
+  mayor diámetro        67.7 %  (al azar 23.8 %)
+  mayor ancho           36.5 %  (al azar 37.6 %)
+  mayor peso            59.4 %  (al azar 23.8 %)
+  lámina más delgada    58.6 %  (al azar 31.6 %)
+  lámina más gruesa     17.8 %  (al azar 31.4 %)
+
+== 3. % por posición (1 = abajo). Los órdenes equivalentes se promedian. "permitidos" = lo que saldría eligiendo al azar entre los permitidos
+
+[ganancia>=0.25, 4 bobinas, 134 cargas]
+                  bobina      orden  p1  p2  p3  p4
+          mayor diámetro     actual  79   5   7   8
+          mayor diámetro     optimo  28  57  11   4
+          mayor diámetro permitidos  45  31  18   6
+             mayor ancho     actual  29  18  26  27
+             mayor ancho     optimo  20  30  22  28
+             mayor ancho permitidos  22  23  27  28
+              mayor peso     actual  64  17  13   5
+              mayor peso     optimo  40  45  12   2
+              mayor peso permitidos  42  31  20   7
+      lámina más delgada     actual  37   7  35  21
+      lámina más delgada     optimo  10  74   4  12
+      lámina más delgada permitidos  31  29  21  19
+       lámina más gruesa     actual  27  30  15  28
+       lámina más gruesa     optimo  30   5  35  30
+       lámina más gruesa permitidos  25  22  24  28
+más lenta (según modelo)     actual  52   5  34   9
+más lenta (según modelo)     optimo  16  83   0   1
+más lenta (según modelo) permitidos  38  32  21   9
+
+[ganancia>=0.25, 5 bobinas, 111 cargas]
+                  bobina      orden  p1  p2  p3  p4   p5
+          mayor diámetro     actual  77   7   4   6  5.0
+          mayor diámetro     optimo  28  35  23   8  6.0
+          mayor diámetro permitidos  33  23  21  16  6.0
+             mayor ancho     actual  20  15  17  16 32.0
+             mayor ancho     optimo  20  18  13  21 29.0
+             mayor ancho permitidos  17  17  16  17 33.0
+              mayor peso     actual  45  14  16  17  8.0
+              mayor peso     optimo  26  28  18  18  9.0
+              mayor peso permitidos  25  23  22  18 12.0
+      lámina más delgada     actual  18  14  20  24 24.0
+      lámina más delgada     optimo   5  53  19   5 18.0
+      lámina más delgada permitidos  19  20  22  20 19.0
+       lámina más gruesa     actual  24  18  22  13 24.0
+       lámina más gruesa     optimo  23   3  10  46 18.0
+       lámina más gruesa permitidos  20  20  19  18 23.0
+más lenta (según modelo)     actual  32  16  20  18 14.0
+más lenta (según modelo)     optimo   5  76  15   0  4.0
+más lenta (según modelo) permitidos  25  23  24  19  9.0
+
+[ganancia>=1, 4 bobinas, 34 cargas]
+                  bobina      orden  p1  p2  p3  p4
+          mayor diámetro     actual  85   6   9   0
+          mayor diámetro     optimo  26  60  12   2
+          mayor diámetro permitidos  46  30  19   6
+             mayor ancho     actual  35  10  21  34
+             mayor ancho     optimo  14  29  20  37
+             mayor ancho permitidos  21  21  26  32
+              mayor peso     actual  50  35  15   0
+              mayor peso     optimo  44  36  16   4
+              mayor peso permitidos  40  30  22   7
+      lámina más delgada     actual  50   0  44   6
+      lámina más delgada     optimo   0  95   4   1
+      lámina más delgada permitidos  37  32  21  10
+       lámina más gruesa     actual  17  38  15  29
+       lámina más gruesa     optimo  35   1  31  34
+       lámina más gruesa permitidos  22  22  24  31
+más lenta (según modelo)     actual  53   0  44   3
+más lenta (según modelo)     optimo   2  98   0   0
+más lenta (según modelo) permitidos  39  32  21   8
+
+[ganancia>=1, 5 bobinas, 45 cargas]
+                  bobina      orden  p1  p2  p3  p4   p5
+          mayor diámetro     actual  69   9   9  11  2.0
+          mayor diámetro     optimo  38  32  14   8  8.0
+          mayor diámetro permitidos  32  23  21  17  6.0
+             mayor ancho     actual  18  21  16  16 30.0
+             mayor ancho     optimo  21  22  13  17 28.0
+             mayor ancho permitidos  17  19  17  15 32.0
+              mayor peso     actual  38  16  16  22  9.0
+              mayor peso     optimo  26  31  11  20 12.0
+              mayor peso permitidos  25  24  22  17 12.0
+      lámina más delgada     actual  14  12  21  38 15.0
+      lámina más delgada     optimo   0  65  20   1 14.0
+      lámina más delgada permitidos  20  20  23  22 14.0
+       lámina más gruesa     actual  30  21  25   6 18.0
+       lámina más gruesa     optimo  27   0  12  46 15.0
+       lámina más gruesa permitidos  22  22  20  18 19.0
+más lenta (según modelo)     actual  18  11  20  38 13.0
+más lenta (según modelo)     optimo   0  90   7   0  3.0
+más lenta (según modelo) permitidos  24  23  24  19 10.0
+
+== 4. posición de la bobina que define el tiempo, y cambio mínimo para llegar a un orden equivalente al mejor (ganancia>=0.25)
+4 bobinas, 134 cargas | limitante actual % [43.0, 0.0, 43.0, 14.0] | limitante en el óptimo % [12.0, 45.0, 28.0, 16.0]
+   cambio mínimo: {'intercambio 1-2': 39.0, 'intercambio 2-3': 27.0, 'mover 3 bobinas': 13.0, 'intercambio 1-3': 8.0, 'intercambio 2-4': 7.0, 'mover 4 bobinas': 4.0, 'intercambio 1-4': 1.0}
+   la limitante actual pasa de -> a (%): {(1, 2): 43.0, (3, 2): 33.0, (4, 2): 10.0, (3, 1): 10.0, (4, 1): 3.0, (4, 3): 1.0}
+5 bobinas, 111 cargas | limitante actual % [25.0, 0.0, 10.0, 56.0, 9.0] | limitante en el óptimo % [12.0, 10.0, 29.0, 37.0, 13.0]
+   cambio mínimo: {'mover 3 bobinas': 22.0, 'mover 4 bobinas': 14.0, 'intercambio 2-4': 13.0, 'intercambio 3-4': 12.0, 'intercambio 1-2': 11.0, 'intercambio 4-5': 7.0, 'intercambio 2-5': 5.0}
+   la limitante actual pasa de -> a (%): {(1, 2): 18.0, (4, 2): 16.0, (4, 3): 16.0, (4, 5): 13.0, (4, 1): 11.0, (3, 2): 10.0}
+
+== 5. reglas aplicadas a TODAS las cargas de 4 bobinas (ordenadas por marzo-mayo); ganancia del óptimo = 0.191 h
+                          regla  ent_h  ent_pct_opt  ent_empeoran  jun_h  jun_pct_opt  jun_empeoran  tot_h  tot_mejoran  tot_empeoran
+lámina más delgada a posición 2  0.125       68.887         2.463  0.172       79.008         2.069  0.137       21.234         2.359
+    mayor diámetro a posición 2  0.038       20.998         7.882  0.118       54.481         4.138  0.059       17.060         6.897
+  intercambiar posiciones 1 y 2  0.026       14.217         7.389  0.087       39.870         3.448  0.042       12.886         6.352
+        mayor peso a posición 1  0.024       13.430         1.724  0.033       15.000         4.138  0.027        6.534         2.359
+       mayor ancho a posición 2  0.024       13.099         7.635  0.011        5.217         8.966  0.021        9.619         7.985
+
+== 5. reglas aplicadas a TODAS las cargas de 5 bobinas (ordenadas por marzo-mayo); ganancia del óptimo = 0.560 h
+                          regla  ent_h  ent_pct_opt  ent_empeoran  jun_h  jun_pct_opt  jun_empeoran  tot_h  tot_mejoran  tot_empeoran
+lámina más delgada a posición 2  0.222       38.404         3.378  0.166       33.951         5.263  0.211       24.194         3.763
+ lámina más gruesa a posición 4  0.146       25.158        14.189  0.182       37.238        13.158  0.153       24.731        13.978
+lámina más delgada a posición 3  0.112       19.278         5.405  0.007        1.464        21.053  0.090       18.817         8.602
+    mayor diámetro a posición 2  0.053        9.206        10.135 -0.094      -19.232        21.053  0.023       16.667        12.366
+        mayor peso a posición 3  0.044        7.567         9.459 -0.056      -11.521        26.316  0.023       12.903        12.903
+
+== 6. ¿cuánto se captura simulando solo intercambios de dos bobinas?
+  un solo intercambio (el mejor de cada carga): 0.252 h, 88.6 % del óptimo
+
+== 7. rasgos de las cargas según la ganancia
+           cargas   cinco  permitidos  dif_ancho  dif_esp  dif_peso  dif_diam  total_h
+grupo                                                                                 
+<0.05         395  13.165       9.873       69.0    0.531     4.875     0.190    1.081
+0.05-0.25      97  23.711      20.629       69.0    0.419     3.069     0.095   12.847
+0.25-1        166  39.759      27.307       98.0    0.548     3.416     0.108   91.422
+>=1            79  56.962      33.291      107.0    0.773     4.124     0.102  104.178
+ganancia media según la posición de la limitante actual:
+           size   mean
+n lim_pos             
+4 1         227  0.219
+  2          34  0.004
+  3         184  0.227
+  4         106  0.130
+5 1          42  0.527
+  2           3  0.000
+  3          20  0.469
+  4         107  0.592
+  5          14  0.664
+
+== 8. sin regla de diámetro: ganancia media 0.447 h, total 330 h (con regla 0.284 h, 210 h)

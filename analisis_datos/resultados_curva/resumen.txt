@@ -1,0 +1,69 @@
+ carga  kappa  horas_ref  horas  cambio_h  cambio_pct  usa_ref  semillas_factibles           horas_semillas
+típica   0.90     21.569 25.114     3.544      16.433    False                   3 [25.114, 25.444, 25.789]
+típica   1.00     21.569 21.569     0.000       0.000     True                   3 [21.561, 21.564, 21.567]
+típica   1.10     21.569 20.975    -0.594      -2.756    False                   3 [20.975, 21.103, 21.269]
+típica   1.25     21.569 20.428    -1.142      -5.293    False                   3 [20.428, 20.489, 20.594]
+pesada   0.90     23.567 27.878     4.311      18.293    False                   3 [27.878, 28.506, 28.578]
+pesada   1.00     23.567 23.567     0.000       0.000     True                   3 [23.567, 23.567, 23.597]
+pesada   1.10     23.567 23.242    -0.325      -1.379    False                   3 [23.242, 23.244, 23.275]
+pesada   1.25     23.567 22.589    -0.978      -4.149    False                   3 [22.589, 22.714, 23.125]
+ lenta   0.90     22.894 27.164     4.269      18.648    False                   3 [27.164, 27.544, 28.075]
+ lenta   1.00     22.894 22.894     0.000       0.000     True                   3 [22.892, 22.892, 22.903]
+ lenta   1.10     22.894 22.544    -0.350      -1.529    False                   3 [22.544, 22.644, 22.653]
+ lenta   1.25     22.894 22.058    -0.836      -3.652    False                   3  [22.058, 22.253, 22.35]
+
+robustez (mismas curvas, otros supuestos; límites recalculados con la referencia bajo cada supuesto)
+ carga  kappa                variante  cambio_h  cumple  exc_dT  exc_rampa  exc10_dT  exc10_rampa
+típica   0.90                    base      3.54    True    0.00       0.00      1.51         4.97
+típica   0.90 contacto de las fuentes      3.35   False    2.84       5.14      3.38         2.95
+típica   0.90        convección -30 %      3.23   False    2.12       2.46      2.75         2.46
+típica   0.90        convección +30 %      3.62   False    0.00       8.31      0.71         3.94
+típica   0.90             malla 31x31      3.55    True    0.00       0.00      1.51         5.08
+típica   1.10                    base     -0.59    True    0.00       0.00      0.00         5.92
+típica   1.10 contacto de las fuentes     -0.56   False    0.00       5.89      0.00         3.44
+típica   1.10        convección -30 %     -0.54   False    0.00      19.88      0.00         3.37
+típica   1.10        convección +30 %     -0.62   False    0.00      45.76      0.00         2.12
+típica   1.10             malla 31x31     -0.59   False    0.00      29.38      0.00         5.63
+típica   1.25                    base     -1.14    True    0.00       0.00      0.00         9.29
+típica   1.25 contacto de las fuentes     -1.08   False    0.00      13.55      0.00         8.88
+típica   1.25        convección -30 %     -1.04   False    0.00       7.10      0.00         7.10
+típica   1.25        convección +30 %     -1.20   False    0.00      45.00      0.00         8.68
+típica   1.25             malla 31x31     -1.14   False    0.00       0.03      0.00        12.79
+pesada   0.90                    base      4.31    True    0.00       0.00      0.94         5.31
+pesada   0.90 contacto de las fuentes      4.20   False    2.04       1.14      2.38         6.31
+pesada   0.90        convección -30 %      3.95   False    1.91       0.37      2.28         3.32
+pesada   0.90        convección +30 %      4.42   False    0.00       0.64      0.00         4.94
+pesada   0.90             malla 31x31      4.31    True    0.00       0.00      0.95         5.31
+pesada   1.10                    base     -0.32    True    0.00       0.00      0.00         3.96
+pesada   1.10 contacto de las fuentes     -0.32   False    0.00       1.83      0.00         5.19
+pesada   1.10        convección -30 %     -0.29   False    0.00       1.77      0.00         1.76
+pesada   1.10        convección +30 %     -0.35   False    0.00       1.86      0.00         4.42
+pesada   1.10             malla 31x31     -0.32   False    0.00       1.23      0.00         3.93
+pesada   1.25                    base     -0.98    True    0.00       0.00      0.00         3.98
+pesada   1.25 contacto de las fuentes     -0.95   False    0.00       2.29      0.00         5.63
+pesada   1.25        convección -30 %     -0.89    True    0.00       0.00      0.00         1.88
+pesada   1.25        convección +30 %     -1.04   False    0.00       1.21      0.00         6.05
+pesada   1.25             malla 31x31     -0.98    True    0.00       0.00      0.00         4.02
+ lenta   0.90                    base      4.27    True    0.00       0.00      1.31         0.89
+ lenta   0.90 contacto de las fuentes      4.13   False    2.29       0.00      2.62         2.01
+ lenta   0.90        convección -30 %      3.89   False    2.15       0.00      2.30         0.63
+ lenta   0.90        convección +30 %      4.42   False    0.00       0.87      0.17         1.08
+ lenta   0.90             malla 31x31      4.27    True    0.00       0.00      1.32         0.76
+ lenta   1.10                    base     -0.35    True    0.00       0.00      0.00         2.13
+ lenta   1.10 contacto de las fuentes     -0.34   False    0.00      39.70      0.00         2.37
+ lenta   1.10        convección -30 %     -0.31   False    0.00      15.34      0.00         0.00
+ lenta   1.10        convección +30 %     -0.38   False    0.00      39.98      0.00         3.18
+ lenta   1.10             malla 31x31     -0.35    True    0.00       0.00      0.00         2.14
+ lenta   1.25                    base     -0.84    True    0.00       0.00      0.00        15.06
+ lenta   1.25 contacto de las fuentes     -0.80   False    0.00       5.88      0.00         2.03
+ lenta   1.25        convección -30 %     -0.75    True    0.00       0.00      0.00        13.23
+ lenta   1.25        convección +30 %     -0.90   False    0.00       4.15      0.00         4.44
+ lenta   1.25             malla 31x31     -0.84    True    0.00       0.00      0.00         0.53
+                         n  cumplen  max_exc_dT  max_exc_rampa
+variante                                                      
+base                     9        9        0.00           0.00
+contacto de las fuentes  9        0        2.84          39.70
+convección +30 %         9        0        0.00          45.76
+convección -30 %         9        2        2.15          19.88
+malla 31x31              9        6        0.00          29.38
+RESUMEN_LISTO

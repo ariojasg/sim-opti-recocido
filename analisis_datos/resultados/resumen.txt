@@ -1,0 +1,52 @@
+== acero 1006 (n=737)  [percentil 5 | mediana | 95]
+  frío al inicio de saturación (°C): 412 | 455 | 502 
+  frío al final de saturación (°C): 584 | 613 | 640 
+  pico del nodo más frío con enfriamiento: 592 | 618 | 643 
+  más caliente al final de saturación: 651 | 661 | 672
+  cargas con todo >=600 al final: 75 % | >=635: 8 % | pico frío >=635: 12 % | >=650: 2 % | Z600>=1: 99 % | Z650>=1: 11 %
+== acero 1010 (n=737)  [percentil 5 | mediana | 95]
+  frío al inicio de saturación (°C): 413 | 454 | 501 
+  frío al final de saturación (°C): 585 | 615 | 642 
+  pico del nodo más frío con enfriamiento: 593 | 619 | 644 
+  más caliente al final de saturación: 652 | 662 | 672
+  cargas con todo >=600 al final: 77 % | >=635: 10 % | pico frío >=635: 14 % | >=650: 3 % | Z600>=1: 99 % | Z650>=1: 13 %
+
+-- 1006, por número de bobinas
+   frio_ini  frio_fin  pico_frio  cargas  sat_h
+n                                              
+4     461.0     617.0      622.0     551   8.35
+5     426.0     595.0      602.0     186   8.17
+-- por saturación registrada
+         frio_ini  frio_fin  cargas
+sat                                
+~8 h        454.0     610.0     546
+8.2-8.9     449.0     610.0      69
+9-10 h      459.0     626.0      99
+10-11.7     434.0     622.0      23
+bobina limitante (% de cargas): {4: {1: 42, 2: 6, 3: 34, 4: 19}, 5: {1: 23, 2: 2, 3: 11, 4: 58, 5: 8}}
+dispersión entre cargas del frío final (desv. est.): 16.9 °C
+horas extra asignadas vs frío predicho a 8 h: spearman = +0.02
+correlación (spearman) con Tiempo Neto: peso +0.58 | frío al inicio de saturación (modelo) -0.49
+  con el error de la recta de peso: -0.17
+
+== sensibilidad (muestra de 80 cargas, 1006): cambio respecto a base, mediana; y si se conserva el orden entre cargas
+                escenario  d_frio_ini  d_frio_fin  frio_fin_mediana  pct_pico_635  orden_rho  misma_bobina_pct
+                  cp -5 %        9.30        5.58            618.00         17.50       1.00            100.00
+                  cp +5 %       -9.03       -5.64            606.46          8.75       1.00             98.75
+       lambda axial -10 %       -7.99       -4.67            607.04          8.75       1.00             97.50
+       lambda axial +10 %        6.81        3.84            616.50         16.25       1.00             95.00
+                  h -30 %      -40.31      -27.38            584.61          0.00       0.98             80.00
+                  h +30 %       23.51       13.11            626.52         35.00       0.99             88.75
+      contacto de fuentes      -26.53      -13.37            599.68          5.00       0.98             81.25
+rampa 1.5 veces más lenta       66.52       15.30            627.45         36.25       0.99             98.75
+  rampa 2 veces más lenta      103.59       24.63            637.16         71.25       0.97             98.75
+                gas -5 °C       -8.10       -5.09            607.21          5.00       1.00             98.75
+                gas +5 °C        8.82        5.28            617.47         18.75       1.00            100.00
+               acero 1010       -0.81        1.56            613.85         15.00       1.00             98.75
+base: frío final mediana 612.2 | % pico frío >=635: 11
+
+== contraste con ensayos CS: bobinas 1146, cargas 495 (mismo acero y espesor parecido)
+  T fría de la bobina (modelo) vs cedencia  : rho=+0.014 [95 %: -0.046, +0.073] | por cada +10 °C: +0.05
+  T fría de la bobina (modelo) vs elongación: rho=+0.014 [95 %: -0.048, +0.078] | por cada +10 °C: +0.00
+  rango de T fría modelada dentro de los grupos (desv. est.): 12.3 °C
+  referencia: temple vs cedencia rho=+0.284 | ancho vs cedencia rho=+0.054
